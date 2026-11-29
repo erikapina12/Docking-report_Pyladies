@@ -9,7 +9,7 @@ Projeto para desenvolver um pacote python que organiza os resultados de docking 
 
 ## 🎯 Objetivo geral
 
-Desenvolver uma ferramenta em Python capaz de ler arquivos de saída do AutoDock Vina, extrair os valores de energia de afinidade previstos, organizar os resultados em tabelas, gerar gráficos comparativos e produzir um relatório resumido automaticamente.
+Desenvolver uma ferramenta em Python capaz de ler estruturas de proteínas em formato PDB ou mmCIF (obtidas do banco de dados RCSB PDB), calcular o RMSD entre elas, organizar os resultados em tabelas e gráficos e exportá-los em CSV e PNG. A ferramenta compara a mesma proteína em estruturas diferentes (com ou sem ligante,aberta ou fechada, mutantes) e proteínas homólogas, com dois modos de pareamento dos resíduos: por número de resíduo ou por alinhamento de sequência.
 
 ## 🗓️ Etapas do projeto
 
@@ -29,10 +29,8 @@ Desenvolver uma ferramenta em Python capaz de ler arquivos de saída do AutoDock
 ### 2. 16/11 — Extração e organização dos resultados
 
 **Objetivo:** desenvolver o processamento automático de múltiplos arquivos.
-
-- [ ] Identificar as poses de cada ligante.
-- [ ] Processar arquivos de diferentes ligantes e receptores.
-- [ ] Calcular RMSD
+- [X] Processar arquivos de diferentes ligantes e receptores.
+- [X] Calcular RMSD
 
 **Entrega:** script capaz de processar vários arquivos e gerar uma tabela consolidada.
 
@@ -40,10 +38,10 @@ Desenvolver uma ferramenta em Python capaz de ler arquivos de saída do AutoDock
 
 **Objetivo:** transformar os dados extraídos em resultados visuais e interpretáveis.
 
-- [ ] Organizar os resultados em tabelas utilizando `pandas`.
-- [ ] Exportar os resultados para CSV.
-- [ ] Criar gráficos comparativos com `Matplotlib`.
-- [ ] Exportar os gráficos em formato PNG.
+- [X] Organizar os resultados em tabelas utilizando `pandas`.
+- [X] Exportar os resultados para CSV.
+- [X] Criar gráficos comparativos com `Matplotlib`.
+- [X] Exportar os gráficos em formato PNG.
 
 **Entrega:** primeira versão funcional do gerador automático de relatórios.
 
@@ -51,11 +49,11 @@ Desenvolver uma ferramenta em Python capaz de ler arquivos de saída do AutoDock
 
 **Objetivo:** finalizar o projeto e disponibilizá-lo para a comunidade.
 
-- [ ] Testar o programa com diferentes arquivos de entrada.
-- [ ] Corrigir erros e melhorar o tratamento de exceções.
-- [ ] Incluir arquivos de exemplo e resultados demonstrativos.
-- [ ] Documentar as limitações da ferramenta.
-- [ ] Revisar o repositório e publicar a versão inicial.
+- [X] Testar o programa com diferentes arquivos de entrada.
+- [X] Corrigir erros e melhorar o tratamento de exceções.
+- [X] Incluir arquivos de exemplo e resultados demonstrativos.
+- [X] Documentar as limitações da ferramenta.
+- [X] Revisar o repositório e publicar a versão inicial.
 
 ### 5. 06/12 — Encerramento
 **Entrega:** versão inicial publicada no GitHub, com código funcional, documentação e exemplos de uso.
