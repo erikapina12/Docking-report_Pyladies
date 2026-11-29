@@ -1,4 +1,4 @@
-🐍 **RMSD Report - Projeto Pyladies 2026**
+#   🐍 **RMSD Report - Projeto Pyladies 2026**
 
 *   Comparador de RMSD entre estruturas de proteínas
 *   Ferramenta Python para comparar estruturas de proteínas via RMSD.
@@ -6,10 +6,10 @@
 
 Esta ferramenta em Python, desenvolvida para rodar no Google Colab, calcula o RMSD (Root Mean Square Deviation) entre duas ou mais estruturas de proteínas. Ela utiliza os átomos de carbono-alfa (CA) para a comparação, aceitando arquivos no formato PDB ou mmCIF, tipicamente obtidos do banco de dados RCSB PDB. A saída inclui uma tabela detalhada por resíduo em formato CSV, um resumo consolidado em CSV e gráficos comparativos em formato PNG. O usuário interage com a ferramenta através de um botão de upload para enviar os arquivos e selecionar o modo de comparação desejado.
 
-Objetivo
+#   **Objetivo**
 Desenvolver uma ferramenta em Python capaz de ler estruturas de proteínas (PDB ou mmCIF) do banco de dados RCSB PDB, calcular o RMSD entre elas, organizar os resultados em tabelas, gerar gráficos comparativos e exportar tudo em CSV e PNG.
 
-Funcionalidades
+#   **Funcionalidades**
 *   Cálculo de RMSD por carbono-alfa (CA).
 *   Suporte aos formatos de arquivo PDB e mmCIF.
 *   Dois modos de pareamento de resíduos: por número ou por alinhamento de sequência.
@@ -17,7 +17,7 @@ Funcionalidades
 *   Criação de gráficos comparativos em PNG.
 *   Execução em ambiente Google Colab com interface de upload de arquivos.
 
-Instalação e uso (Google Colab)
+#   **Instalação e uso (Google Colab)**
 A ferramenta é projetada para ser utilizada diretamente no Google Colab, sem necessidade de instalação local.
 
 ```python
@@ -93,44 +93,44 @@ print("\nGráfico salvo em grafico_rmsd.png")
 plt.show()
 ```
 
-Parâmetros
+**Parâmetros**
 *   `arquivos_dados`: Dicionário contendo os arquivos PDB/mmCIF enviados.
 *   `modo`: String, define o método de pareamento de resíduos. Pode ser 'numero' (padrão) ou 'sequencia'.
 *   `cadeia_ref`: String, especifica a cadeia de referência a ser utilizada no modo 'sequencia' (opcional, se não especificado, tenta usar a primeira cadeia encontrada).
 *   `cadeia_mod`: String, especifica a cadeia a ser comparada no modo 'sequencia' (opcional, se não especificado, tenta usar a primeira cadeia encontrada).
 *   `referencia`: (Opcional) Nome do arquivo a ser usado como referência. Se não especificado, o primeiro arquivo enviado é considerado a referência.
 
-Saídas
+**Saídas**
 *   Tabela CSV detalhada por resíduo.
 *   Tabela CSV com resumo consolidado da comparação.
 *   Gráficos em PNG mostrando a distribuição do RMSD.
 
-Interpretação dos resultados
+**Interpretação dos resultados**
 O RMSD (Root Mean Square Deviation) é uma métrica que quantifica a diferença média quadrática entre as posições dos átomos (neste caso, os carbonos-alfa) de duas estruturas após uma superposição ótima.
 *   Um RMSD baixo indica alta similaridade estrutural entre as duas conformações da proteína.
 *   Um RMSD alto sugere diferenças estruturais significativas.
 A análise por resíduo permite identificar quais partes da proteína exibem maior ou menor variação. A interpretação deve considerar o contexto biológico e o modo de comparação utilizado. O modo 'sequencia' é mais apropriado para comparar homólogos com possíveis variações na numeração ou pequenas inserções/deleções. O modo 'numero' é ideal para comparar diferentes conformações da *mesma* proteína onde a numeração dos resíduos é preservada.
 
-Exemplos testados
+**Exemplos testados**
 *   Comparação de diferentes conformações da mesma proteína (ex: aberta vs. fechada).
 *   Comparação de estruturas de proteínas homólogas de espécies distintas.
 
-Limitações
+**Limitações**
 *   A ferramenta não lê arquivos do AutoDock Vina, não realiza docking e não extrai energia de afinidade.
 *   O escopo se restringe à comparação de estruturas da *mesma* proteína ou de proteínas homólogas. Não é recomendado para proteínas sem relação evolutiva.
 *   A ferramenta não calcula o RMSD de ligantes.
 *   A análise de sequência no modo 'sequencia' exige uma cadeia por estrutura.
 *   Os avisos automáticos de pareamento são heurísticas e devem ser complementados pelo julgamento do usuário.
 
-Dependências
+**Dependências**
 *   Biopython
 *   ipywidgets
 *   pandas
 *   numpy
 *   matplotlib
 
-Autoras
+**Autoras**
 Érika Pina e Jaqueline Souza (Projeto PyLadies 2026 - Dupla: Docking Girls)
 
-Licença
+**Licença**
 [LICENÇA]
