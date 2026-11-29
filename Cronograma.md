@@ -1,9 +1,9 @@
-# Docking Report - Projeto Pyladies 2026
-Projeto para desenvolver um pacote python que organiza os resultados de docking de vários ligantes e receptores.
+# RMSD Report - Projeto Pyladies 2026
+Projeto para desenvolver um pacote python que calcule o RMSD de proteínas.
 
-# 📅 Cronograma de Desenvolvimento — Docking Report
+# 📅 Cronograma de Desenvolvimento — RMSD Report
 
-**Projeto:** Docking Report — Gerador Automático de Relatórios de Docking Molecular  
+**Projeto:** RMSD Report — Gerador de RMSD automático 
 **Grupo:** PyLadies  
 **Período:** 18/10/2026 a 06/12/2026
 
@@ -15,7 +15,7 @@ Desenvolver uma ferramenta em Python capaz de ler estruturas de proteínas em fo
 
 ### 1. 08/11 — Planejamento e leitura dos arquivos
 
-**Objetivo:** compreender o formato dos arquivos de saída do AutoDock Vina e estruturar o projeto.
+**Objetivo:** compreender o formato dos arquivos PDB extraídos de bancos de dados e estruturar o projeto.
 
 - [X] Definir os objetivos e os requisitos mínimos do programa.
 - [X] Conhecer a estrutura dos arquivos de saída de Docking Molecular.
@@ -65,5 +65,3 @@ Desenvolver uma ferramenta em Python capaz de ler estruturas de proteínas em fo
 - **Matplotlib:** geração de gráficos comparativos.
 - **Módulos padrão do Python:** leitura de arquivos, manipulação de diretórios e tratamento de erros.
 - **Git e GitHub:** controle de versão, colaboração e documentação.
-- **Autodock Vina
-
